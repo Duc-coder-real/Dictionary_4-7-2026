@@ -1,0 +1,8 @@
+player = {
+    "ten": "duc",
+    "lop": 100,
+    "do aura": 100,
+    "do dep trai": 100
+}
+
+print(player)
